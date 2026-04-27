@@ -1,0 +1,28 @@
+.contenedor-principal{
+    max-width: 1440px;
+    margin: auto;
+}
+.contenedor{
+    display: flex;
+    height: 900px;
+}
+header{
+    height: 350px;
+    background-color: darkcyan;
+}
+footer{
+    height: 50px;
+    background-color: lightskyblue;
+}
+nav{
+    background-color: cyan;
+    width: 25%;
+}
+main{
+    background-color: deepskyblue;
+    width: 50%;
+}
+.login{
+    background-color: darkturquoise;
+    width: 25%;
+}
